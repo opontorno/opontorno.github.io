@@ -3,7 +3,7 @@
   "citations": 80,
   "projects": 5,
   "collaborations": 3,
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-11-30",
   "h_index": 5,
   "source": "Semantic Scholar API",
   "avg_citations": 10.0,
@@ -166,7 +166,7 @@
         "updated_at": "2026-11-09T10:40:01Z"
       }
     ],
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-11-30",
     "source": "GitHub API"
   },
   "author_id": "2282534052",
