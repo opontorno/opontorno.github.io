@@ -1,12 +1,12 @@
 {
   "publications": 8,
-  "citations": 80,
+  "citations": 82,
   "projects": 5,
   "collaborations": 3,
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-14",
   "h_index": 5,
   "source": "Semantic Scholar API",
-  "avg_citations": 10.0,
+  "avg_citations": 10.2,
   "most_cited": 26,
   "publications_details": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "title": "WILD: a new in-the-Wild Image Linkage Dataset for synthetic image attribution",
-      "citations": 20,
+      "citations": 21,
       "year": 2025
     },
     {
